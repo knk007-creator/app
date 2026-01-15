@@ -1,0 +1,89 @@
+{
+  "summary": {
+    "total_tests": 13,
+    "passed_tests": 12,
+    "failed_tests": 1,
+    "success_rate": 92.3076923076923,
+    "timestamp": "2026-01-15T02:21:31.140150"
+  },
+  "detailed_results": [
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-15T02:21:30.598154"
+    },
+    {
+      "test": "User Login (test@example.com)",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-15T02:21:30.868272"
+    },
+    {
+      "test": "Get Current User",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-15T02:21:30.905043"
+    },
+    {
+      "test": "Invalid Login Protection",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-15T02:21:30.945342"
+    },
+    {
+      "test": "Unauthorized Access Protection",
+      "success": false,
+      "details": "Expected 401, got 403. Response: {\"detail\":\"Not authenticated\"}",
+      "timestamp": "2026-01-15T02:21:31.000282"
+    },
+    {
+      "test": "Latest Energy Metrics",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-15T02:21:31.038668"
+    },
+    {
+      "test": "Metrics Fields Validation",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-15T02:21:31.039305"
+    },
+    {
+      "test": "Metrics History (24h)",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-15T02:21:31.100897"
+    },
+    {
+      "test": "History Data Count",
+      "success": true,
+      "details": "Got 24 hours of data",
+      "timestamp": "2026-01-15T02:21:31.101630"
+    },
+    {
+      "test": "History Data Structure",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-15T02:21:31.101642"
+    },
+    {
+      "test": "Device List",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-15T02:21:31.139273"
+    },
+    {
+      "test": "Device Count",
+      "success": true,
+      "details": "Found 4 devices",
+      "timestamp": "2026-01-15T02:21:31.139866"
+    },
+    {
+      "test": "Device Structure",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-15T02:21:31.139875"
+    }
+  ]
+}
